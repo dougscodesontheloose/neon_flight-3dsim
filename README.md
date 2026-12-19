@@ -26,3 +26,7 @@ A browser-based 3D flight simulator built with Three.js.
 
 ## Credits
 Built using [Three.js](https://threejs.org/).
+
+## License
+
+The original project code is available under the [MIT License](LICENSE). Third-party dependencies and assets retain their respective licenses and rights.
